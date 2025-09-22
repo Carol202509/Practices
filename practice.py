@@ -44,9 +44,3 @@ def is_reversed(word1, word2):
 
 print(is_reversed(word1, word2))
 
-
-
-# lists []
-# Elements/ items can be of any type
-
-
